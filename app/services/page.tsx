@@ -1,5 +1,6 @@
 import { CtaBanner } from "@/components/cta-banner";
 import { SectionTitle } from "@/components/section-title";
+import Link from "next/link";
 import { services } from "@/lib/site-data";
 
 export default function ServicesPage() {
@@ -21,6 +22,12 @@ export default function ServicesPage() {
             </p>
             <h3 className="mt-2 text-xl font-bold text-slate-900">{service.title}</h3>
             <p className="mt-3 text-slate-600">{service.description}</p>
+            <Link
+              href={`/services/${service.slug}`}
+              className="mt-4 inline-flex rounded-full bg-brand-blue/10 px-4 py-2 text-sm font-semibold text-brand-blue transition hover:bg-brand-blue hover:text-white"
+            >
+              View details
+            </Link>
           </article>
         ))}
       </section>

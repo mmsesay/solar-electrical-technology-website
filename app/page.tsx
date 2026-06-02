@@ -94,6 +94,12 @@ export default function Home() {
             >
               <h3 className="text-lg font-semibold text-slate-900">{service.title}</h3>
               <p className="mt-2 text-sm text-slate-600">{service.description}</p>
+              <Link
+                href={`/services/${service.slug}`}
+                className="mt-4 inline-flex rounded-full bg-brand-blue/10 px-4 py-2 text-sm font-semibold text-brand-blue transition hover:bg-brand-blue hover:text-white"
+              >
+                Learn more
+              </Link>
             </article>
           ))}
         </div>
