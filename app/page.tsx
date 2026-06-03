@@ -5,9 +5,9 @@ import { SectionTitle } from "@/components/section-title";
 import { company, focusAreas, services } from "@/lib/site-data";
 
 const highlights = [
-  "Professional installation standards",
-  "Reliable long-term technical support",
-  "Clean energy systems tailored for Liberia",
+  "Solar design, installation, and maintenance",
+  "Full-scope construction from site works to finishing",
+  "Residential and industrial wiring you can trust",
 ];
 
 export default function Home() {
@@ -19,7 +19,8 @@ export default function Home() {
             Clean. Reliable. Future-Ready.
           </p>
           <h1 className="text-balance text-4xl font-extrabold leading-tight text-slate-900 md:text-5xl">
-            Solar power solutions built for homes, businesses, and institutions.
+            Solar, construction, and electrical solutions for homes, businesses,
+            and institutions.
           </h1>
           <p className="mt-5 max-w-xl text-base text-slate-600 md:text-lg">
             {company.tagLine} We help customers reduce power interruptions and
@@ -43,7 +44,7 @@ export default function Home() {
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-yellow/20 via-white to-brand-green/20 p-6">
           <Image
             src="/logo.JPG"
-            alt={`${company.shortName} logo`}
+            alt={`${company.name} logo`}
             width={500}
             height={500}
             className="mx-auto w-full max-w-[360px] rounded-2xl"
@@ -56,7 +57,7 @@ export default function Home() {
         <SectionTitle
           eyebrow="Why Choose Us"
           title="Dependable engineering, practical execution, and customer-first support"
-          description="Our team delivers complete solar services from design through maintenance with a strong focus on safety, durability, and measurable performance."
+          description="Our team delivers solar, construction, wiring, and electrical services with a strong focus on safety, quality workmanship, and dependable results."
         />
         <div className="grid gap-4 md:grid-cols-3">
           {highlights.map((item) => (
@@ -84,10 +85,11 @@ export default function Home() {
       <section className="space-y-8">
         <SectionTitle
           eyebrow="Our Services"
-          title="Complete solar and electrical technology services"
+          title="Solar, construction, wiring, and electrical services"
+          description="From clean energy systems to full construction and electricity work—we support projects across Liberia."
         />
         <div className="grid gap-4 md:grid-cols-2">
-          {services.slice(0, 4).map((service) => (
+          {services.map((service) => (
             <article
               key={service.title}
               className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"

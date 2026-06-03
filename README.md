@@ -1,6 +1,6 @@
-# Solar Electrical ETS Website
+# Solar electrical technology and engineering solution Inc Liberia
 
-Marketing website for **Solar Electrical Engineering & Technology Solution, Inc** — a Liberia-based solar and electrical engineering company serving homes, businesses, and institutions with design, installation, maintenance, and technical support.
+Marketing website for **Solar electrical technology and engineering solution Inc Liberia** — a Liberia-based solar and electrical engineering company serving homes, businesses, and institutions with design, installation, maintenance, and technical support.
 
 Built with Next.js (App Router), TypeScript, and Tailwind CSS.
 

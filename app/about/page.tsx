@@ -9,12 +9,13 @@ export default function AboutPage() {
         <SectionTitle
           eyebrow="About Us"
           title={company.name}
-          description="A Liberia-based solar and electrical engineering company focused on safe, high-quality, and performance-driven solutions."
+          description="A Liberia-based company delivering solar, construction, residential and industrial wiring, and complete electrical solutions."
         />
         <p className="mt-6 text-slate-600">
           We combine practical engineering with responsive customer support. From
-          installation to after-sales service, we help clients maintain reliable
-          power systems that perform over time.
+          solar installations and construction projects to wiring and electricity
+          work, we help clients build safely and keep power systems performing over
+          time.
         </p>
       </section>
 

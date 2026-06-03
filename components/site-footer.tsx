@@ -6,7 +6,9 @@ export function SiteFooter() {
     <footer className="mt-20 border-t border-slate-200 bg-slate-950 text-slate-200">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
         <div className="space-y-3">
-          <h3 className="text-lg font-semibold text-white">{company.shortName}</h3>
+          <h3 className="text-base font-semibold leading-snug text-white">
+            {company.name}
+          </h3>
           <p className="text-sm text-slate-300">{company.tagLine}</p>
         </div>
 

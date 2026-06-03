@@ -1,6 +1,5 @@
 export const company = {
-  name: "Solar Electrical Engineering & Technology Solution, Inc",
-  shortName: "Solar Electrical ETS",
+  name: "Solar electrical technology and engineering solution Inc Liberia",
   email: "SolarelectricalETS128@gmail.com",
   phonePrimary: "+231 880 542 383",
   phoneSecondary: "+231 776 811 761",
@@ -8,14 +7,14 @@ export const company = {
   phoneHrefSecondary: "tel:+231776811761",
   address: "RIA Highway, Kende Town, Monrovia, Liberia",
   tagLine:
-    "Powering urban and rural Liberia with clean, reliable solar solutions.",
+    "Powering urban and rural Liberia with solar, construction, and dependable electrical solutions.",
   mission:
-    "To provide reliable solar power and electrical engineering solutions through safe installations, quality components, and responsive technical support.",
+    "To deliver reliable solar power, full-scope construction, and safe electrical work—including residential wiring, industrial wiring, and complete electricity solutions—through quality craftsmanship and responsive support.",
   vision:
     "A Liberia powered by clean, reliable, and affordable solar electricity with resilient systems and trusted long-term service.",
   whatsappNumber: "231880542383",
   whatsappLink:
-    "https://wa.me/231880542383?text=Hello%20Solar%20Electrical%20ETS%2C%20I%20would%20like%20to%20request%20a%20solar%20consultation.",
+    "https://wa.me/231880542383?text=Hello%20Solar%20electrical%20technology%20and%20engineering%20solution%20Inc%20Liberia%2C%20I%20would%20like%20to%20request%20a%20solar%20consultation.",
 };
 
 export const navLinks = [
@@ -106,6 +105,58 @@ export const services = [
       "Long-term reliability support and optimization",
     ],
   },
+  {
+    slug: "construction-services",
+    title: "Construction Services",
+    description:
+      "Full-scope construction support—we handle everything from site works and building construction to finishing, ready for use and long-term durability.",
+    icon: "construction",
+    details: [
+      "New builds, extensions, renovations, and structural works",
+      "Site preparation, foundations, roofing, and finishing",
+      "Coordination of civil, structural, and electrical trades on one project",
+      "Practical planning and delivery aligned with your timeline and budget",
+    ],
+  },
+  {
+    slug: "residential-wiring",
+    title: "Residential Wiring",
+    description:
+      "Safe electrical wiring for homes, apartments, and housing projects—from new installs to upgrades and rewiring.",
+    icon: "residential",
+    details: [
+      "Complete house wiring layouts and circuit design",
+      "Distribution boards, outlets, lighting, and appliance circuits",
+      "Rewiring older homes and adding capacity for modern loads",
+      "Testing, labeling, and handover with clear safety guidance",
+    ],
+  },
+  {
+    slug: "industrial-wiring",
+    title: "Industrial Wiring",
+    description:
+      "Heavy-duty electrical installations for workshops, factories, warehouses, and commercial facilities that need reliable power under load.",
+    icon: "industrial",
+    details: [
+      "Power distribution for machinery, motors, and production equipment",
+      "Panel boards, protective devices, and cable containment systems",
+      "Industrial lighting, outlets, and dedicated equipment circuits",
+      "Installations built for demanding loads and operational continuity",
+    ],
+  },
+  {
+    slug: "electrical-power-solutions",
+    title: "Electrical & Power Solutions",
+    description:
+      "Complete electricity services—connections, repairs, upgrades, and power infrastructure to keep homes and businesses running safely.",
+    icon: "electrical",
+    details: [
+      "Electrical fault finding, repairs, and system upgrades",
+      "Grid connections, metering, switching, and backup power integration",
+      "Lighting, outlets, generators, and facility electrical maintenance",
+      "Safety inspections and recommendations for efficient power use",
+    ],
+  },
 ];
 
 export function getServiceBySlug(slug: string) {
@@ -113,8 +164,10 @@ export function getServiceBySlug(slug: string) {
 }
 
 export const focusAreas = [
-  "Residential customers needing dependable home power",
+  "Residential customers needing dependable home power and wiring",
   "Businesses and commercial entities requiring stable operations",
+  "Construction and building projects from groundworks to completion",
+  "Industrial sites, workshops, and factories needing heavy-duty wiring",
   "Schools, institutions, and community organizations",
   "NGOs and organizations managing mission-critical facilities",
 ];
@@ -154,5 +207,15 @@ export const faqItems = [
     question: "Do you offer maintenance contracts?",
     answer:
       "Yes. We provide maintenance plans for routine checks, cleaning, electrical inspections, and preventive servicing.",
+  },
+  {
+    question: "Do you handle construction projects?",
+    answer:
+      "Yes. We provide full-scope construction services—from site works and building construction through finishing—so you can work with one team on your project.",
+  },
+  {
+    question: "Can you do residential and industrial wiring?",
+    answer:
+      "Yes. We install and upgrade residential wiring for homes and housing projects, and industrial wiring for workshops, factories, warehouses, and commercial facilities.",
   },
 ];

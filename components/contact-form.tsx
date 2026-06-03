@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { services } from "@/lib/site-data";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -93,13 +94,11 @@ export function ContactForm() {
           <option value="" disabled>
             Select a service
           </option>
-          <option value="Solar Design & Consultancy">Solar Design & Consultancy</option>
-          <option value="Installation & Integration">Installation & Integration</option>
-          <option value="Maintenance & Repairs">Maintenance & Repairs</option>
-          <option value="Technical Support">Technical Support</option>
-          <option value="Institutional Energy Solutions">
-            Institutional Energy Solutions
-          </option>
+          {services.map((service) => (
+            <option key={service.slug} value={service.title}>
+              {service.title}
+            </option>
+          ))}
         </select>
       </label>
 

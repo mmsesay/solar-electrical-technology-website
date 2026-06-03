@@ -9,8 +9,8 @@ export default function ServicesPage() {
       <section className="rounded-3xl bg-white p-7 shadow-sm md:p-10">
         <SectionTitle
           eyebrow="Services"
-          title="End-to-end solar and electrical solutions"
-          description="Designed for reliability, safety, and long-term performance across residential, commercial, and institutional environments."
+          title="Solar, construction, wiring, and electrical solutions"
+          description="From solar energy and construction to residential wiring, industrial wiring, and complete electricity services—built for reliability and safety across Liberia."
         />
       </section>
 
@@ -37,11 +37,11 @@ export default function ServicesPage() {
           Typical Delivery Approach
         </h3>
         <ol className="mt-4 grid gap-3 text-slate-700 md:grid-cols-2">
-          <li>1. Site assessment and energy needs analysis</li>
-          <li>2. Solution design and technical proposal</li>
-          <li>3. Installation and system integration</li>
-          <li>4. Testing, handover, and user guidance</li>
-          <li>5. Follow-up support and maintenance planning</li>
+          <li>1. Site visit, scope review, and requirements assessment</li>
+          <li>2. Technical proposal, drawings, and budget alignment</li>
+          <li>3. Construction, wiring, or installation execution</li>
+          <li>4. Testing, safety checks, and project handover</li>
+          <li>5. Follow-up support, maintenance, and upgrades</li>
         </ol>
       </section>
 

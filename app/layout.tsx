@@ -21,38 +21,40 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Solar Electrical ETS | Clean Solar Power in Liberia",
-    template: "%s | Solar Electrical ETS",
+    default: company.name,
+    template: `%s | ${company.name}`,
   },
   description:
-    "Solar Electrical Engineering & Technology Solution, Inc delivers reliable solar design, installation, and support for homes, businesses, and institutions in Liberia.",
+    `${company.name} delivers solar, construction, wiring, and electrical solutions for homes, businesses, and institutions in Liberia.`,
   keywords: [
     "solar company Liberia",
     "solar installation Monrovia",
-    "solar engineering Liberia",
+    "construction company Liberia",
+    "residential wiring Liberia",
+    "industrial wiring Liberia",
+    "electrical contractor Liberia",
     "clean energy Liberia",
-    "solar maintenance Liberia",
   ],
   openGraph: {
-    title: "Solar Electrical ETS | Clean Solar Power in Liberia",
+    title: company.name,
     description:
       "Reliable solar design, installation, maintenance, and technical support for homes, businesses, and institutions in Liberia.",
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "Solar Electrical ETS",
+    siteName: company.name,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Solar Electrical ETS",
+        alt: company.name,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Solar Electrical ETS | Clean Solar Power in Liberia",
+    title: company.name,
     description:
       "Dependable solar engineering and technology solutions for homes, businesses, and institutions.",
     images: ["/opengraph-image"],
@@ -68,7 +70,6 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: company.name,
-    alternateName: company.shortName,
     url: "https://solarelectricalets.com",
     logo: `${siteUrl}/logo.JPG`,
     email: company.email,

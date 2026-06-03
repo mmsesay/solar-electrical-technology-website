@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CtaBanner } from "@/components/cta-banner";
-import { getServiceBySlug, services } from "@/lib/site-data";
+import { company, getServiceBySlug, services } from "@/lib/site-data";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricalets.com";
 
@@ -30,7 +30,7 @@ export async function generateMetadata({
     title: service.title,
     description: service.description,
     openGraph: {
-      title: `${service.title} | Solar Electrical ETS`,
+      title: `${service.title} | ${company.name}`,
       description: service.description,
       url: `${siteUrl}/services/${service.slug}`,
       images: ["/opengraph-image"],
@@ -53,7 +53,7 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
     serviceType: selectedService.title,
     provider: {
       "@type": "Organization",
-      name: "Solar Electrical Engineering & Technology Solution, Inc",
+      name: company.name,
     },
     areaServed: "Liberia",
     description: selectedService.description,

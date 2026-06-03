@@ -14,15 +14,15 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-3">
           <Image
             src="/logo.JPG"
-            alt={`${company.shortName} logo`}
+            alt={`${company.name} logo`}
             width={52}
             height={52}
             className="h-12 w-12 rounded-full border border-brand-blue/20 object-cover"
             priority
           />
-          <div className="hidden sm:block">
-            <p className="text-sm font-semibold text-slate-900">
-              {company.shortName}
+          <div className="hidden max-w-[11rem] sm:block lg:max-w-sm">
+            <p className="text-xs font-semibold leading-snug text-slate-900 lg:text-sm">
+              {company.name}
             </p>
             <p className="text-xs text-slate-500">Monrovia, Liberia</p>
           </div>

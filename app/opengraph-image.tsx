@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
+import { company } from "@/lib/site-data";
 
-export const alt = "Solar Electrical ETS";
+export const alt = company.name;
 export const size = {
   width: 1200,
   height: 630,
@@ -33,14 +34,15 @@ export default function OpengraphImage() {
         >
           <div
             style={{
-              fontSize: 26,
+              fontSize: 20,
               fontWeight: 700,
               color: "#1f4f97",
-              letterSpacing: "0.08em",
-              textTransform: "uppercase",
+              letterSpacing: "0.04em",
+              maxWidth: 760,
+              lineHeight: 1.2,
             }}
           >
-            Solar Electrical ETS
+            {company.name}
           </div>
           <div
             style={{
