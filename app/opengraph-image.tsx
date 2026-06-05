@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
 import { company } from "@/lib/site-data";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricaltech.com";
+
 export const alt = company.name;
 export const size = {
   width: 1200,
@@ -9,6 +11,15 @@ export const size = {
 export const contentType = "image/png";
 
 export default function OpengraphImage() {
+  const host =
+    (() => {
+      try {
+        return new URL(siteUrl).hostname;
+      } catch {
+        return "solarelectricaltech.com";
+      }
+    })() || "solarelectricaltech.com";
+
   return new ImageResponse(
     (
       <div
@@ -76,7 +87,7 @@ export default function OpengraphImage() {
           }}
         >
           <span>Design • Installation • Maintenance</span>
-          <span>solarelectricalets.com</span>
+          <span>{host}</span>
         </div>
       </div>
     ),

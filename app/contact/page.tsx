@@ -43,8 +43,7 @@ export default function ContactPage() {
           </div>
 
           <div className="rounded-xl border border-brand-blue/20 bg-brand-blue/5 p-4 text-sm text-slate-700">
-            Form submissions are wired to the `/api/contact` endpoint and ready for
-            your Nodemailer SMTP configuration.
+            For fast support, message us on WhatsApp or call the numbers listed above.
           </div>
         </aside>
 

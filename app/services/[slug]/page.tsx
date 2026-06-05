@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CtaBanner } from "@/components/cta-banner";
 import { company, getServiceBySlug, services } from "@/lib/site-data";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricalets.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricaltech.com";
 
 type ServiceDetailPageProps = {
   params: Promise<{ slug: string }>;
@@ -19,6 +19,7 @@ export async function generateMetadata({
 }: ServiceDetailPageProps): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
+  const resolvedSiteUrl = siteUrl.endsWith("/") ? siteUrl.slice(0, -1) : siteUrl;
 
   if (!service) {
     return {
@@ -32,7 +33,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${service.title} | ${company.name}`,
       description: service.description,
-      url: `${siteUrl}/services/${service.slug}`,
+      url: `${resolvedSiteUrl}/services/${service.slug}`,
       images: ["/opengraph-image"],
     },
   };

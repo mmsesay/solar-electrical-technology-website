@@ -6,7 +6,7 @@ import { WhatsAppFab } from "@/components/whatsapp-fab";
 import { company } from "@/lib/site-data";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricalets.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://solarelectricaltech.com";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -70,12 +70,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const resolvedSiteUrl = siteUrl.endsWith("/") ? siteUrl.slice(0, -1) : siteUrl;
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: company.name,
-    url: "https://solarelectricalets.com",
-    logo: `${siteUrl}/logo.JPG`,
+    url: resolvedSiteUrl,
+    logo: `${resolvedSiteUrl}/logo.JPG`,
     email: company.email,
     telephone: [company.phonePrimary, company.phoneSecondary],
     address: {
