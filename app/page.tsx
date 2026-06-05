@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CtaBanner } from "@/components/cta-banner";
 import { SectionTitle } from "@/components/section-title";
-import { company, focusAreas, services } from "@/lib/site-data";
+import { company, focusAreas, galleryPhotos, services } from "@/lib/site-data";
 
 const highlights = [
   "Solar design, installation, and maintenance",
@@ -103,6 +103,35 @@ export default function Home() {
                 Learn more
               </Link>
             </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-8">
+        <SectionTitle
+          eyebrow="Our Work"
+          title="Real installations across Liberia"
+          description="From rooftop solar arrays to indoor battery systems—our team delivers hands-on engineering and dependable results on every job site."
+        />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {galleryPhotos.map((photo) => (
+            <figure
+              key={photo.src}
+              className="group overflow-hidden rounded-2xl bg-white shadow-sm"
+            >
+              <div className="relative aspect-[4/3] overflow-hidden">
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  className="object-cover transition duration-300 group-hover:scale-105"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                />
+              </div>
+              <figcaption className="px-4 py-3 text-sm font-medium text-slate-700">
+                {photo.caption}
+              </figcaption>
+            </figure>
           ))}
         </div>
       </section>

@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     default: company.name,
     template: `%s | ${company.name}`,
   },
+  icons: {
+    icon: [{ url: "/icon", type: "image/png" }],
+    apple: [{ url: "/apple-icon", type: "image/png" }],
+  },
   description:
     `${company.name} delivers solar, construction, wiring, and electrical solutions for homes, businesses, and institutions in Liberia.`,
   keywords: [

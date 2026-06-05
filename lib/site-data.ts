@@ -172,6 +172,39 @@ export const focusAreas = [
   "NGOs and organizations managing mission-critical facilities",
 ];
 
+export const galleryPhotos = [
+  {
+    src: "/solaretes_photos/091275fc-565d-4434-8b24-056bc0a2a50d.JPG",
+    alt: "Technician installing solar panels on a rooftop in Liberia",
+    caption: "Rooftop solar panel installation",
+  },
+  {
+    src: "/solaretes_photos/36249fee-f4b1-467b-b21e-4412c481d72e.JPG",
+    alt: "Solar technicians wiring an electrical control enclosure on site",
+    caption: "On-site electrical integration",
+  },
+  {
+    src: "/solaretes_photos/58098718-8e45-462b-b2ec-3a02a4c6d551.JPG",
+    alt: "Large-scale solar panel array mounted on a steel support structure",
+    caption: "Commercial solar array structure",
+  },
+  {
+    src: "/solaretes_photos/0f92312b-4fe7-469c-91ad-45dddd39b4e4.JPG",
+    alt: "Completed indoor solar inverter and battery storage installation",
+    caption: "Indoor inverter and battery setup",
+  },
+  {
+    src: "/solaretes_photos/3398c657-4abf-4d13-a4c5-1d5e0871937c.JPG",
+    alt: "Technician standing beside a wall-mounted solar inverter and battery bank",
+    caption: "Residential backup power system",
+  },
+  {
+    src: "/solaretes_photos/236a84a2-78ec-4334-86e1-e7149e9e8f76.JPG",
+    alt: "Team members reviewing solar battery equipment in a warehouse facility",
+    caption: "Equipment staging and quality checks",
+  },
+];
+
 export const coreValues = [
   "Quality & Safety",
   "Reliability",

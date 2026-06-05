@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CtaBanner } from "@/components/cta-banner";
 import { SectionTitle } from "@/components/section-title";
 import { company, coreValues } from "@/lib/site-data";
@@ -11,12 +12,23 @@ export default function AboutPage() {
           title={company.name}
           description="A Liberia-based company delivering solar, construction, residential and industrial wiring, and complete electrical solutions."
         />
-        <p className="mt-6 text-slate-600">
-          We combine practical engineering with responsive customer support. From
-          solar installations and construction projects to wiring and electricity
-          work, we help clients build safely and keep power systems performing over
-          time.
-        </p>
+        <div className="mt-8 grid items-center gap-8 md:grid-cols-2">
+          <p className="text-slate-600">
+            We combine practical engineering with responsive customer support. From
+            solar installations and construction projects to wiring and electricity
+            work, we help clients build safely and keep power systems performing over
+            time.
+          </p>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-slate-100">
+            <Image
+              src="/solaretes_photos/36249fee-f4b1-467b-b21e-4412c481d72e.JPG"
+              alt="Solar technicians working on an electrical control enclosure on site"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+            />
+          </div>
+        </div>
       </section>
 
       <section className="grid gap-5 md:grid-cols-2">
